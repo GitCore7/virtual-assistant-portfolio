@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sergey Hakobyan's Virtual Assistant portfolio: inbox management, scheduling, research, documentation, travel planning, and administrative support.">
+  <meta name="theme-color" content="#0b1324">
+  <title>Sergey Hakobyan | Virtual Assistant Portfolio</title>
+  <style>
+    :root {
+      --bg: #08111f;
+      --surface: #0f1b2d;
+      --surface-2: #13233a;
+      --text: #f4f7fb;
+      --muted: #a9b6c9;
+      --blue: #63a7ff;
+      --blue-2: #2f75c9;
+      --green: #5dd6a5;
+      --line: rgba(255,255,255,.10);
+      --shadow: 0 20px 60px rgba(0,0,0,.28);
+      --radius: 22px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 15% 0%, rgba(47,117,201,.26), transparent 30%),
+        radial-gradient(circle at 85% 10%, rgba(93,214,165,.10), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 36px)); margin: auto; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8,17,31,.78);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: -.02em;
+      text-decoration: none;
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 22px; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 650;
+    }
+    .nav-links a:hover { color: white; }
+
+    .hero {
+      padding: 92px 0 62px;
+      display: grid;
+      grid-template-columns: 1.35fr .65fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      gap: 9px;
+      align-items: center;
+      color: var(--green);
+      font-weight: 750;
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .dot {
+      width: 9px; height: 9px; border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 7px rgba(93,214,165,.10);
+    }
+
+    h1 {
+      margin: 18px 0;
+      font-size: clamp(44px, 7vw, 76px);
+      line-height: 1.02;
+      letter-spacing: -.055em;
+      max-width: 850px;
+    }
+
+    .hero-copy {
+      color: var(--muted);
+      font-size: 19px;
+      max-width: 760px;
+    }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-weight: 780;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      transition: transform .18s ease, background .18s ease, border-color .18s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--blue); color: #07111f; border-color: transparent; }
+    .btn-secondary { background: rgba(255,255,255,.04); color: white; }
+    .btn-secondary:hover { border-color: rgba(99,167,255,.55); }
+
+    .profile-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      background: linear-gradient(155deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+      box-shadow: var(--shadow);
+    }
+
+    .initials {
+      width: 76px; height: 76px;
+      display: grid; place-items: center;
+      border-radius: 20px;
+      background: linear-gradient(135deg, var(--blue), #8ec0ff);
+      color: #08111f;
+      font-weight: 900;
+      font-size: 25px;
+      margin-bottom: 22px;
+    }
+
+    .profile-card h2 { margin: 0; font-size: 23px; }
+    .profile-card p { color: var(--muted); margin: 7px 0 0; }
+    .mini-list { margin: 22px 0 0; padding: 0; list-style: none; }
+    .mini-list li {
+      padding: 10px 0;
+      color: #d7e1ee;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .mini-list span { color: var(--muted); }
+
+    .section { padding: 72px 0; }
+    .section-head { max-width: 760px; margin-bottom: 30px; }
+    .section-kicker {
+      color: var(--blue);
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: .09em;
+      font-size: 12px;
+    }
+    h2.section-title {
+      margin: 8px 0 10px;
+      font-size: clamp(32px, 4vw, 46px);
+      letter-spacing: -.035em;
+      line-height: 1.1;
+    }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+    .skill {
+      min-height: 108px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.035);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .skill strong { font-size: 15px; }
+    .skill small { color: var(--muted); }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .project {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: linear-gradient(155deg, rgba(255,255,255,.055), rgba(255,255,255,.022));
+      border-radius: var(--radius);
+      padding: 28px;
+      min-height: 365px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 35px rgba(0,0,0,.13);
+    }
+
+    .project::after {
+      content: "";
+      position: absolute;
+      width: 150px; height: 150px;
+      border-radius: 50%;
+      top: -90px; right: -65px;
+      background: rgba(99,167,255,.12);
+    }
+
+    .project-number {
+      color: var(--blue);
+      font-weight: 850;
+      letter-spacing: .08em;
+      font-size: 13px;
+    }
+
+    .project h3 {
+      margin: 13px 0 10px;
+      font-size: 25px;
+      line-height: 1.18;
+      letter-spacing: -.025em;
+    }
+
+    .project p { color: var(--muted); margin: 0; }
+    .project ul {
+      margin: 18px 0 24px;
+      padding-left: 20px;
+      color: #d8e1ed;
+    }
+
+    .project-links {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .file-link {
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+    .file-link:hover { border-color: var(--blue); background: rgba(99,167,255,.08); }
+
+    .disclosure {
+      margin-top: 26px;
+      color: var(--muted);
+      padding: 18px 20px;
+      border-left: 3px solid var(--blue);
+      background: rgba(99,167,255,.06);
+      border-radius: 0 13px 13px 0;
+      font-size: 14px;
+    }
+
+    .contact {
+      border: 1px solid var(--line);
+      background: linear-gradient(135deg, rgba(99,167,255,.15), rgba(93,214,165,.07));
+      border-radius: var(--radius);
+      padding: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .contact h2 { margin: 0 0 8px; font-size: 34px; letter-spacing: -.03em; }
+    .contact p { color: var(--muted); margin: 0; }
+
+    footer {
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      margin-top: 80px;
+      padding: 28px 0 46px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-top: 70px; }
+      .profile-card { max-width: 560px; }
+      .skills-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links a:not(.contact-nav) { display: none; }
+      .projects { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact { align-items: flex-start; flex-direction: column; padding: 30px; }
+      h1 { font-size: 47px; }
+    }
+
+    @media (max-width: 440px) {
+      .skills-grid { grid-template-columns: 1fr; }
+      .actions .btn { width: 100%; }
+      .project { padding: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Sergey Hakobyan</a>
+      <div class="nav-links">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Portfolio</a>
+        <a class="contact-nav" href="mailto:sergey.hakobyan.virtualassistant@gmail.com">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <div class="container hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Available for remote opportunities</div>
+        <h1>Reliable virtual support for busy teams.</h1>
+        <p class="hero-copy">
+          I help professionals stay organized through structured inbox management,
+          accurate scheduling, clear documentation, research, task tracking, and
+          dependable follow-up.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">View my work</a>
+          <a class="btn btn-secondary" href="mailto:sergey.hakobyan.virtualassistant@gmail.com">Email me</a>
+          <a class="btn btn-secondary" href="VA_Portfolio.docx" download>Download portfolio</a>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Professional profile">
+        <div class="initials">SH</div>
+        <h2>Sergey Hakobyan</h2>
+        <p>Virtual Assistant · Yerevan, Armenia</p>
+        <ul class="mini-list">
+          <li><span>Work style</span> Organized and responsive</li>
+          <li><span>Communication</span> Professional English</li>
+          <li><span>Availability</span> Remote</li>
+          <li><span>Contact</span> Email</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Core capabilities</div>
+          <h2 class="section-title">Practical support skills</h2>
+          <p>Focused on the administrative work entry-level Virtual Assistants are expected to perform accurately and consistently.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill"><strong>Inbox management</strong><small>Triage, labels, follow-up</small></div>
+          <div class="skill"><strong>Calendar support</strong><small>Scheduling and conflicts</small></div>
+          <div class="skill"><strong>Task tracking</strong><small>Status and deadlines</small></div>
+          <div class="skill"><strong>Research</strong><small>Structured findings</small></div>
+          <div class="skill"><strong>Documentation</strong><small>Clear business records</small></div>
+          <div class="skill"><strong>Travel planning</strong><small>Itineraries and budgets</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Selected work</div>
+          <h2 class="section-title">Virtual Assistant portfolio projects</h2>
+          <p>Each project demonstrates a specific administrative workflow through polished documents and spreadsheet deliverables.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-number">PROJECT 01</div>
+            <h3>Inbox Management</h3>
+            <p>Organized a simulated executive inbox by urgency, action status, and business category.</p>
+            <ul>
+              <li>Triaged 12 realistic messages</li>
+              <li>Assigned clear priorities and labels</li>
+              <li>Prepared concise professional replies</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="01_inbox-management/inbox_management.xlsx">View tracker</a>
+              <a class="file-link" href="01_inbox-management/inbox_workflow.docx">View workflow</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 02</div>
+            <h3>Calendar and Scheduling</h3>
+            <p>Built a five-day executive calendar and resolved scheduling conflicts across priorities and time zones.</p>
+            <ul>
+              <li>Created 12 calendar events</li>
+              <li>Resolved 3 schedule conflicts</li>
+              <li>Added preparation notes and buffers</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="02_calendar-and-scheduling/calendar_schedule.xlsx">View calendar</a>
+              <a class="file-link" href="02_calendar-and-scheduling/scheduling_system.docx">View process</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Task and Client Tracking</h3>
+            <p>Designed a clean system for tracking assignments, deadlines, client status, and next actions.</p>
+            <ul>
+              <li>Managed 15 simulated tasks</li>
+              <li>Tracked 6 client records</li>
+              <li>Prepared Notion-ready CSV imports</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="03_task-and-client-tracking/task_client_tracker.xlsx">View tracker</a>
+              <a class="file-link" href="03_task-and-client-tracking/task_management_workflow.docx">View workflow</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 04</div>
+            <h3>Travel Planning</h3>
+            <p>Prepared a structured three-day business trip itinerary with costs, preferences, and contingency planning.</p>
+            <ul>
+              <li>Built a complete itinerary</li>
+              <li>Tracked estimated and actual costs</li>
+              <li>Documented backup arrangements</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="04_travel-planning/travel_budget.xlsx">View itinerary</a>
+              <a class="file-link" href="04_travel-planning/executive_travel_brief.docx">View travel brief</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 05</div>
+            <h3>Meeting Agenda and Notes</h3>
+            <p>Created a complete meeting package covering the agenda, key decisions, action items, and follow-up.</p>
+            <ul>
+              <li>Structured a 45-minute agenda</li>
+              <li>Recorded decisions and responsibilities</li>
+              <li>Drafted the follow-up email</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="05_meeting-agenda-and-notes/meeting_action_items.xlsx">View action items</a>
+              <a class="file-link" href="05_meeting-agenda-and-notes/meeting_package.docx">View meeting package</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 06</div>
+            <h3>Company Research</h3>
+            <p>Organized a simulated prospect-research dataset using defined criteria and consistent quality checks.</p>
+            <ul>
+              <li>Researched 15 fictional SaaS companies</li>
+              <li>Documented fit criteria and contact roles</li>
+              <li>Summarized practical findings</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="06_company-research/company_research.xlsx">View research sheet</a>
+              <a class="file-link" href="06_company-research/research_report.docx">View research report</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 07</div>
+            <h3>Expense and Invoice Tracking</h3>
+            <p>Created a simple financial-administration system for expense records, receipt status, invoices, and follow-ups.</p>
+            <ul>
+              <li>Tracked 18 simulated expenses</li>
+              <li>Managed 8 invoice records</li>
+              <li>Documented basic control checks</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="07_expense-and-invoice-tracking/expense_invoice_tracker.xlsx">View finance tracker</a>
+              <a class="file-link" href="07_expense-and-invoice-tracking/finance_controls.docx">View controls</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-number">PROJECT 08</div>
+            <h3>Executive Assistant Simulation</h3>
+            <p>Prioritized a busy simulated workday containing conflicting requests, deadlines, and administrative decisions.</p>
+            <ul>
+              <li>Handled 15 incoming requests</li>
+              <li>Explained priority decisions</li>
+              <li>Produced an end-of-day report</li>
+            </ul>
+            <div class="project-links">
+              <a class="file-link" href="08_executive-assistant-simulation/executive_day_log.xlsx">View day log</a>
+              <a class="file-link" href="08_executive-assistant-simulation/end_of_day_report.docx">View final report</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="disclosure">
+          <strong>Portfolio disclosure:</strong> These are independent simulated projects created to demonstrate practical Virtual Assistant skills. They are not presented as paid client work.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <div>
+          <h2>Let’s work together.</h2>
+          <p>Available for entry-level remote Virtual Assistant and administrative support roles.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:sergey.hakobyan.virtualassistant@gmail.com">sergey.hakobyan.virtualassistant@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Sergey Hakobyan · Virtual Assistant Portfolio</div>
+  </footer>
+</body>
+</html>
