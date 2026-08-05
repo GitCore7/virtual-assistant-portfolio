@@ -1,0 +1,148 @@
+{
+  "title": "Simulated Independent Portfolio Project — AI-Powered Virtual Assistant (Sergey Hakobyan, Yerevan)",
+  "scenario": "This is an independent simulated project created by Sergey Hakobyan to demonstrate core virtual assistant capabilities. This simulation is not paid client work; all messages, documents, and actions are realistic examples designed for learning and interview presentation.",
+  "skills": [
+    "Email triage and professional correspondence",
+    "Calendar and meeting management (time zone coordination)",
+    "Travel research and itinerary planning",
+    "Expense reconciliation and invoice handling",
+    "Contract review and basic clause editing",
+    "Report compilation and data summarization",
+    "Basic IT troubleshooting (login, 2FA, SSO guidance)",
+    "Document drafting and minute-taking",
+    "Task tracking and follow-up (Trello/Asana/Google Tasks)",
+    "Client intake and discovery call preparation",
+    "Multilingual communication (English, Armenian, Russian)"
+  ],
+  "workflow": [
+    "Intake: Read incoming message, label by category (client/meeting/finance/etc.), and assign priority.",
+    "Triage: If urgent, act immediately (login resets, locked accounts). Otherwise schedule actions and set follow-up reminders.",
+    "Research & Preparation: Gather required information (flight options, invoice history, contract clauses), prepare attachments and one-page summaries.",
+    "Coordinate: Create calendar events with explicit time-zone notes, send meeting agendas, and confirm attendees.",
+    "Execute: Submit payments or expense requests to accounting portal (simulated), perform password resets or SSO configuration steps (simulated).",
+    "Document: Save minutes, upload receipts, annotate contracts, and log all actions in the project tracker.",
+    "Follow-up: Send concise status updates and schedule next checkpoints; set reminders for unresolved items.",
+    "Quality control: Verify attachments open, double-check dates/times, confirm senders, and keep backups of important documents."
+  ],
+  "emails": [
+    {
+      "sender": "potential.client@startup.com",
+      "subject": "Inquiry: Virtual assistant support for three founders",
+      "deadline": "2026-07-18",
+      "priority": "Normal",
+      "labels": "client, inquiry, discovery",
+      "action": "Replied with service overview, proposed a 30-minute discovery call and added a provisional calendar slot (2026-07-20 10:00 AM Yerevan time) pending confirmation.",
+      "reply": "Hello, thank you for reaching out. I can support founders with calendar management, travel logistics, and task triage. I am available for a 30-minute discovery call on 2026-07-20 at 10:00 AM (Yerevan / AMT). Proposed agenda: 1) Top priorities, 2) Current pain points, 3) Scope & hours, 4) Next steps. Please confirm or propose another time and I will send a calendar invite with a short intake form."
+    },
+    {
+      "sender": "team.lead@remoteservice.co",
+      "subject": "Weekly sync — July 21",
+      "deadline": "2026-07-21",
+      "priority": "High",
+      "labels": "meeting, calendar, prep",
+      "action": "Confirmed attendance, drafted a 3-point agenda and a 2-slide status summary, attached the agenda to the calendar event, and set a 1-hour reminder.",
+      "reply": "Accepted — thank you. I will join the weekly sync on 2026-07-21. Proposed agenda items: 1) Current blockers and support needs, 2) Upcoming deadlines and resource requests, 3) Quick wins for next week. I attached a two-slide status summary with completed tasks and outstanding issues. Please advise if you want additional items."
+    },
+    {
+      "sender": "billing@vendorsupply.io",
+      "subject": "Invoice #1023 — Overdue Notice",
+      "deadline": "2026-07-22",
+      "priority": "High",
+      "labels": "finance, invoice, overdue",
+      "action": "Reviewed invoice against ledger entries, scheduled a payment authorization request (simulated), and flagged a follow-up reminder for 2026-07-24.",
+      "reply": "Hello, thank you for the notice. I am reviewing Invoice #1023 against our ledger and will submit the payment authorization request by 2026-07-23. If you can confirm the final amount including VAT, I will finalize processing. Note: this message is part of an independent simulation of standard accounts payable workflows."
+    },
+    {
+      "sender": "conference@startupsummit.org",
+      "subject": "Speaker confirmation: Tbilisi Startup Summit — Travel info needed",
+      "deadline": "2026-07-25",
+      "priority": "Normal",
+      "labels": "travel, event, booking",
+      "action": "Researched Yerevan–Tbilisi travel options, created a short itinerary with flight and bus alternatives, estimated costs, and added the draft itinerary to a shared spreadsheet.",
+      "reply": "Hello, thank you for the speaker invitation. I confirm interest and propose the following travel options from Yerevan: 1) Flight (Yerevan to Tbilisi) — 07:00 departure, 08:15 arrival — 120 USD round-trip estimate; 2) Shared shuttle — 3.5 hours, 35 USD. Preferred hotel: centrally located near Rustaveli Avenue. Please confirm whether travel is reimbursed and any preferred vendor; I will then finalize a booking and send a full itinerary."
+    },
+    {
+      "sender": "marketing@agency.news",
+      "subject": "Monthly VA Tips newsletter — content approval",
+      "deadline": "2026-07-27",
+      "priority": "Low",
+      "labels": "marketing, newsletter, content",
+      "action": "Drafted three subject-line options, two short content sections (productivity tip + tool recommendation), and a scheduling plan for A/B testing. Prepared images and alt text.",
+      "reply": "Draft attached. Suggested subject lines: 1) \"3 Time-Saving Tips for Busy Founders\", 2) \"How to Delegate Email Overload\", 3) \"Make Your Calendar Work for You\". Content sections are a 90-word productivity tip and a 120-word tool spotlight (calendar batching). Please confirm final subject line and send any edits; I will schedule the A/B test for Tuesday morning."
+    },
+    {
+      "sender": "user.support@crmapp.com",
+      "subject": "Unable to access CRM — Account locked",
+      "deadline": "2026-07-19",
+      "priority": "Urgent",
+      "labels": "login, IT, support",
+      "action": "Initiated password reset, provided step-by-step 2FA re-registration guidance, confirmed the user was able to log in, and documented the incident in the support log.",
+      "reply": "Hi — I reset your account lock and sent a secure password reset link. Steps to regain access: 1) Open the link and set a new password (min 12 characters), 2) Complete the 2FA setup by scanning the QR code or entering the provided code into your authenticator app, 3) Confirm successful login. If you still see an error, reply with a screenshot and I will escalate. Note: I logged steps taken in the support ticket for traceability."
+    },
+    {
+      "sender": "legal@smallbiz.co",
+      "subject": "Draft freelance agreement — review requested",
+      "deadline": "2026-07-23",
+      "priority": "High",
+      "labels": "contract, review, NDA",
+      "action": "Reviewed the draft, flagged payment cadence (net 30 vs net 14), termination and IP clauses, suggested tightening the confidentiality and data ownership language, and returned an annotated PDF with comments.",
+      "reply": "Thank you for the draft. I reviewed the agreement and recommend the following edits: 1) Change payment terms to net 14 or include late fee schedule; 2) Clarify IP assignment scope for deliverables; 3) Add a 30-day termination notice for mutual termination. I have annotated the attached draft with suggested text. Would you like to discuss the changes on a 20-minute call?"
+    },
+    {
+      "sender": "reports@projecttracker.com",
+      "subject": "June activity report (attached)",
+      "deadline": "2026-07-30",
+      "priority": "Normal",
+      "labels": "report, monthly, analytics",
+      "action": "Compiled the monthly summary: total billed hours (simulated) 68, tasks completed 24, top three productivity metrics. Created a concise one-page executive summary and attached CSV and PDF exports.",
+      "reply": "Attached is the June activity summary. Key highlights: 1) 68 hours logged (administration, travel coordination, client communications), 2) 24 tasks closed, 3) Average response time to client emails — 4.2 hours. I attached a one-page executive summary for quick review. If you want any metric broken out by category, I can update the CSV and resend."
+    },
+    {
+      "sender": "ops@clientco.com",
+      "subject": "Action items from July 15 kickoff",
+      "deadline": "2026-07-16",
+      "priority": "Normal",
+      "labels": "meeting, follow-up, tasks",
+      "action": "Drafted meeting minutes, extracted actionable items, created Trello cards with owners and due dates, and sent the task list to stakeholders.",
+      "reply": "Thank you for the kickoff. Attached are the meeting minutes and an itemized list of action items assigned to each owner with deadlines: 1) Set up shared folder — Anna — due 2026-07-20, 2) Prepare content outline — David — due 2026-07-22, 3) Confirm vendor list — Me — due 2026-07-19. I created Trello cards and added due-date reminders. Please let me know if any ownership changes are needed."
+    },
+    {
+      "sender": "finance@myfirm.com",
+      "subject": "Submit travel receipts for reimbursement",
+      "deadline": "2026-07-28",
+      "priority": "Normal",
+      "labels": "finance, expenses, travel",
+      "action": "Collected and scanned receipts, itemized expenses in the expense portal (flight, hotel, local transport), and submitted the reimbursement request with attachments (JPEG/PDF).",
+      "reply": "I have submitted the travel expense claim for the Tbilisi trip with the following items: Flight — 120.00 USD, Hotel — 90.00 USD/night x 2 nights = 180.00 USD, Shuttle — 35.00 USD. Receipts attached. Reimbursement request reference: EXP-2026-077. Please confirm when the request is approved and scheduled for payment."
+    },
+    {
+      "sender": "it@saasplatform.com",
+      "subject": "SSO setup invitation — action required",
+      "deadline": "2026-07-20",
+      "priority": "High",
+      "labels": "login, IT, security",
+      "action": "Completed the SSO metadata exchange (simulated), coordinated a test login with the platform admin, verified SSO worked for a test account, and documented setup steps for future onboarding.",
+      "reply": "Hello — I completed the SSO configuration and performed a test login that succeeded. Next steps: 1) Please confirm the list of users to enable SSO for, 2) I will schedule a short onboarding session for 5 users on 2026-07-21 to verify their access. Let me know if you need the technical metadata file resent."
+    },
+    {
+      "sender": "vendor@coworking.am",
+      "subject": "Workspace booking confirmation",
+      "deadline": "2026-07-26",
+      "priority": "Low",
+      "labels": "travel, vendor, booking",
+      "action": "Confirmed a 2-day flexible desk booking, added location and detailed directions to the calendar event, and prepared a short travel directions note for arrival from central Yerevan.",
+      "reply": "Thank you for the confirmation. I have booked a flexible desk for 2026-07-25 to 2026-07-26. I added the workspace location and directions to the calendar event, including nearest metro and taxi estimates (approx. 6–8 minutes from Republic Square). Please let me know if you need meeting room access or catering options."
+    }
+  ],
+  "daily_summary": "Today I triaged 12 simulated messages, prioritized two urgent IT items (CRM account lock and SSO setup), confirmed a weekly sync and a discovery call in the calendar with explicit AMT time-zone notes, reviewed and annotated a freelance agreement with suggested edits, prepared a travel itinerary and submitted a simulated expense claim, and compiled a concise one-page monthly activity summary. All actions were logged in the task board and attachments were verified to open properly.",
+  "quality_checks": [
+    "Verify calendar invitations include explicit time zone (AMT) and a calendar attachment; confirm attendees received the invite.",
+    "Open all attached documents (PDF, CSV, JPEG) to ensure they display correctly before sending.",
+    "Cross-check invoice amounts against ledger entries and note invoice numbers in the reimbursement request.",
+    "For password resets and SSO changes, confirm successful login by test account and document steps taken.",
+    "Annotate contract changes with suggested language and request explicit confirmation when edits affect payment or IP clauses.",
+    "Record all sent messages and follow-ups in the project tracker with timestamps and next-action reminders.",
+    "Use a short executive summary (one page) for reports to ensure busy stakeholders see the key metrics quickly.",
+    "Keep backups of receipts and contracts in a secure folder and ensure any sensitive files are shared using secure links."
+  ]
+}

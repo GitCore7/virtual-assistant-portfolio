@@ -1,0 +1,285 @@
+{
+  "title": "AI-powered Virtual Assistant — Calendar & Email Automation (Simulated Independent Project)",
+  "scenario": "Independent simulated project created by Sergey Hakobyan (Yerevan, Armenia) for portfolio and interview purposes. This is not paid client work; it is a demonstrative engagement that models a typical small-business virtual assistant offering enhanced with AI automation. Objective: prototype a repeatable service package (email triage, calendar management, meeting summaries, basic travel coordination) using OpenAI-powered summaries, automation (Zapier), and productivity tools to demonstrate measurable time savings and operational controls.",
+  "skills": [
+    "Calendar management and scheduling automation (Calendly, Google Calendar)",
+    "Email triage and prioritization workflows",
+    "Prompt engineering for meeting summaries and drafts (OpenAI)",
+    "Automation tools (Zapier) and integrations (Google Workspace, Notion)",
+    "Knowledge-base creation (Notion) and SOP documentation",
+    "Time tracking and small-business billing (Toggl, invoicing templates)",
+    "Client communication and professional US business English",
+    "Basic bookkeeping and expense tracking",
+    "Data privacy practices and access controls",
+    "Onboarding and SLA definition"
+  ],
+  "expenses": [
+    {
+      "date": "2026-05-02",
+      "vendor": "OpenAI (API credits)",
+      "category": "AI tools",
+      "description": "API credits used for prototype meeting summaries and prompt testing (simulated project usage).",
+      "amount_usd": 60.0,
+      "payment_method": "PayPal",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-05",
+      "vendor": "Zapier",
+      "category": "Automation",
+      "description": "One-month subscription for multi-step automations connecting Gmail, Google Calendar, and Notion.",
+      "amount_usd": 20.0,
+      "payment_method": "credit_card",
+      "receipt_status": "emailed",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-06",
+      "vendor": "Calendly",
+      "category": "Scheduling",
+      "description": "Calendly Pro monthly subscription for automated scheduling links and integrations.",
+      "amount_usd": 12.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-10",
+      "vendor": "Google Workspace",
+      "category": "Productivity",
+      "description": "Business Starter plan for professional email and shared calendars (monthly).",
+      "amount_usd": 6.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-12",
+      "vendor": "Notion",
+      "category": "Knowledge Management",
+      "description": "Notion Personal Pro (annual, prorated) for client KB and SOP templates.",
+      "amount_usd": 48.0,
+      "payment_method": "PayPal",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-15",
+      "vendor": "Grammarly",
+      "category": "Writing Tools",
+      "description": "Monthly Grammarly Premium for polished client communication.",
+      "amount_usd": 12.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-18",
+      "vendor": "Amazon",
+      "category": "Equipment",
+      "description": "Blue Yeti USB microphone to improve remote meeting audio quality during demos.",
+      "amount_usd": 120.0,
+      "payment_method": "credit_card",
+      "receipt_status": "scanned",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-20",
+      "vendor": "Amazon",
+      "category": "Equipment",
+      "description": "Logitech C920 webcam for professional demo calls and recordings.",
+      "amount_usd": 90.0,
+      "payment_method": "credit_card",
+      "receipt_status": "scanned",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-22",
+      "vendor": "Impact Hub Yerevan",
+      "category": "Workspace",
+      "description": "Coworking day passes (5 days) used for focused setup and client-call blocks.",
+      "amount_usd": 75.0,
+      "payment_method": "cash",
+      "receipt_status": "missing (photo available)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-25",
+      "vendor": "Toggl Track",
+      "category": "Time Tracking",
+      "description": "Toggl Track annual subscription for accurate time logs used in SLA measurement.",
+      "amount_usd": 60.0,
+      "payment_method": "PayPal",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-05-27",
+      "vendor": "Namecheap",
+      "category": "Hosting & Domain",
+      "description": "Domain registration and basic hosting for a portfolio/demo landing page.",
+      "amount_usd": 18.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-01",
+      "vendor": "Udemy",
+      "category": "Training",
+      "description": "Prompt Engineering Fundamentals course to strengthen AI-driven summaries and prompts.",
+      "amount_usd": 30.0,
+      "payment_method": "PayPal",
+      "receipt_status": "emailed",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-03",
+      "vendor": "Local mobile operator",
+      "category": "Communications",
+      "description": "SIM/data top-up for reliable mobile connectivity during remote calls and coordination.",
+      "amount_usd": 15.0,
+      "payment_method": "cash",
+      "receipt_status": "missing (SMS confirmation kept)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-05",
+      "vendor": "Canva",
+      "category": "Design",
+      "description": "Canva Pro monthly to create professional one-pagers, invoice templates, and slide decks.",
+      "amount_usd": 13.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-07",
+      "vendor": "Local Print Shop",
+      "category": "Marketing",
+      "description": "Business cards and a printed one-pager for local networking and demo meetings.",
+      "amount_usd": 25.0,
+      "payment_method": "cash",
+      "receipt_status": "scanned",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-10",
+      "vendor": "Freelance accountant (consultation)",
+      "category": "Professional Services",
+      "description": "Two-hour bookkeeping and tax consultation to set up simplified expense tracking.",
+      "amount_usd": 80.0,
+      "payment_method": "bank_transfer",
+      "receipt_status": "emailed",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-12",
+      "vendor": "SSL Provider",
+      "category": "Security",
+      "description": "SSL certificate upgrade for the demo landing page.",
+      "amount_usd": 10.0,
+      "payment_method": "credit_card",
+      "receipt_status": "uploaded (PDF)",
+      "approval_status": "self-approved"
+    },
+    {
+      "date": "2026-06-15",
+      "vendor": "Local Stationery",
+      "category": "Office Supplies",
+      "description": "Notebooks, USB cables and small supplies used during setup and demos.",
+      "amount_usd": 22.0,
+      "payment_method": "cash",
+      "receipt_status": "scanned",
+      "approval_status": "self-approved"
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_id": "SIM-INV-0001",
+      "client": "Demo Startup - Acme AI (simulated)",
+      "issue_date": "2026-05-15",
+      "due_date": "2026-05-30",
+      "amount_usd": 450.0,
+      "status": "paid (simulated)",
+      "next_action": "Record simulated payment and archive. Note: used in portfolio revenue demo only."
+    },
+    {
+      "invoice_id": "SIM-INV-0002",
+      "client": "Demo SME - Bright Events (simulated)",
+      "issue_date": "2026-05-18",
+      "due_date": "2026-06-01",
+      "amount_usd": 300.0,
+      "status": "sent",
+      "next_action": "Follow up by email if unpaid on due date (2026-06-01); include payment link and summary of deliverables."
+    },
+    {
+      "invoice_id": "SIM-INV-0003",
+      "client": "Training Workshop - NGO TeachLocal (simulated)",
+      "issue_date": "2026-05-20",
+      "due_date": "2026-06-20",
+      "amount_usd": 600.0,
+      "status": "draft",
+      "next_action": "Finalize scope and convert draft to sent once scope confirmation is received."
+    },
+    {
+      "invoice_id": "SIM-INV-0004",
+      "client": "Pilot Project - RemoteOps LLC (simulated)",
+      "issue_date": "2026-05-25",
+      "due_date": "2026-06-10",
+      "amount_usd": 900.0,
+      "status": "overdue",
+      "next_action": "Send polite reminder and payment link; escalate to phone call if no response within 7 days."
+    },
+    {
+      "invoice_id": "SIM-INV-0005",
+      "client": "Subscription Setup - Solo Founder (simulated)",
+      "issue_date": "2026-06-01",
+      "due_date": "2026-06-15",
+      "amount_usd": 200.0,
+      "status": "sent",
+      "next_action": "Confirm receipt of invoice and offer ACH/PayPal/credit card payment options."
+    },
+    {
+      "invoice_id": "SIM-INV-0006",
+      "client": "Email Triage Package - Beta Client (simulated)",
+      "issue_date": "2026-06-05",
+      "due_date": "2026-06-20",
+      "amount_usd": 350.0,
+      "status": "paid (simulated)",
+      "next_action": "Record as simulated revenue; prepare short case note for portfolio describing outcomes (time saved metrics)."
+    },
+    {
+      "invoice_id": "SIM-INV-0007",
+      "client": "Consulting Session - ProductiveHour (simulated)",
+      "issue_date": "2026-06-10",
+      "due_date": "2026-06-25",
+      "amount_usd": 180.0,
+      "status": "partially_paid",
+      "next_action": "Request remaining balance of $90 and confirm receipt of partial payment; update ledger."
+    },
+    {
+      "invoice_id": "SIM-INV-0008",
+      "client": "Demo Retainer Mock Invoice - TestAccount (simulated)",
+      "issue_date": "2026-06-15",
+      "due_date": "2026-07-15",
+      "amount_usd": 220.0,
+      "status": "sent",
+      "next_action": "Schedule retainer kickoff call after payment is received; include onboarding checklist in follow-up."
+    }
+  ],
+  "controls": [
+    "Client data consent template and minimal data retention policy (portfolio level)",
+    "Two-factor authentication (2FA) enabled on all accounts used for the project",
+    "Separate business banking and payment links for simulated invoicing and record-keeping",
+    "Centralized receipts folder (scanned uploads) and monthly reconciliation with Toggl timesheets",
+    "Automated backup schedule for Notion knowledge base and meeting artifacts",
+    "SLA template: email triage response within 24 hours, urgent items within 2 hours",
+    "Versioned SOPs for onboarding, email triage, calendar management, and prompt templates",
+    "Invoice numbering policy and simulated invoice status tracking (draft, sent, paid, overdue)",
+    "Access control policy: least privilege for integrations and shared credentials rotated quarterly",
+    "Incident/escalation path for missed meetings or automation failures (documented in Notion)"
+  ],
+  "monthly_summary": "Overview (May–June 2026): This independent, simulated portfolio project demonstrates a repeatable AI-powered virtual assistant package built and documented by Sergey Hakobyan in Yerevan, Armenia. Purpose: prototype a client-ready set of services (email triage, calendar automation, meeting summaries, light travel coordination) and validate operational controls and pricing. Key deliverables: (1) Email triage SOP and canned responses; (2) Automated scheduling flow linking Calendly → Google Calendar → Notion via Zapier; (3) Prompt-engineered meeting summary templates using OpenAI; (4) Notion client knowledge base and onboarding checklist; (5) Invoicing and expense tracking examples (simulated). Outcomes and metrics (simulated): estimated time savings of 3.5–4 hours per week for a typical solo founder by automating scheduling and summarized meeting notes; 75% reduction in manual scheduling steps during demos; two simulated invoice payments recorded for portfolio demonstration totaling $800 (simulated). Financial snapshot (simulated): total recorded expenses $716.00; simulated invoice run total $3,200.00 (all simulated — not actual client revenue). Controls and risk mitigations implemented: consent template, 2FA, backup routines, timesheet reconciliation and an SLA. Next steps for interviews and client conversations: be ready to walk through the Zapier automation flow (Gmail → Notion templates → Calendar), show a sample prompt and resulting meeting summary, explain the onboarding checklist and SLA, and describe the bookkeeping approach used (simple reconciliation of receipts with Toggl time entries). This project is explicitly an independent simulated engagement created for portfolio use; no client was paid for this work."
+}

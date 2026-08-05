@@ -1,0 +1,245 @@
+{
+  "title": "Sergey Hakobyan — Simulated AI-Powered Virtual Assistant Portfolio Project (Independent, Not Paid Client Work)",
+  "scenario": "Independent simulated project created by Sergey Hakobyan, an AI-powered Virtual Assistant based in Yerevan, Armenia. This is a beginner-friendly, interview-ready simulation of working with small local and remote clients on typical VA tasks: onboarding, calendar management, email triage, bookings, CRM setup, invoicing, bilingual communications, automations, and client training. All client records and deliverables are fictional and created for portfolio demonstration only.",
+  "skills": [
+    "Calendar management (Google Calendar, Calendly)",
+    "Email triage and templates (Gmail canned responses, Outlook)",
+    "Client onboarding and SOP creation",
+    "CRM setup and data import (Notion, Google Sheets)",
+    "Basic automation (Zapier, Make/Make.com)",
+    "Invoice creation and payment links (Stripe, QuickBooks basics)",
+    "Travel and booking coordination",
+    "Bilingual (Armenian/English) communications and localization",
+    "Social media scheduling basics (Buffer/Later)",
+    "Reporting and dashboards (Google Sheets + Data Studio)",
+    "Virtual training and documentation",
+    "Prompt design for AI-assisted workflows"
+  ],
+  "tasks": [
+    {
+      "task_id": "T1",
+      "client": "Simulated - Yerevan Boutique Co.",
+      "task": "Create and send an onboarding packet (Google Form + welcome email + access checklist).",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "Not Started",
+      "due_date": "2026-08-12",
+      "next_action": "Send onboarding Google Form and request preferred contact times.",
+      "notes": "Simulated onboarding workflow includes company info, access credentials checklist (Google Workspace, POS), and billing preferences."
+    },
+    {
+      "task_id": "T2",
+      "client": "Simulated - Remote Startup StreakLabs",
+      "task": "Set up shared Google Drive structure and permission groups for team documents.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "In Progress",
+      "due_date": "2026-08-18",
+      "next_action": "Create folder template (Admin, Marketing, Product) and assign view/edit permissions.",
+      "notes": "Include naming conventions and a single-file README to standardize use. Tools: Google Drive, Google Workspace Admin suggestions."
+    },
+    {
+      "task_id": "T3",
+      "client": "Simulated - Freelance Designer Anna Petrosyan",
+      "task": "Draft three customer-facing email templates (intro, quote, follow-up) and implement as Gmail canned responses.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "Not Started",
+      "due_date": "2026-08-15",
+      "next_action": "Draft first versions of 'intro' and 'quote' templates and request feedback.",
+      "notes": "Templates will follow Anna's brand voice; include polite Armenian/English bilingual closing options."
+    },
+    {
+      "task_id": "T4",
+      "client": "Simulated - Ararat Cafe",
+      "task": "Create a 4-week social media content calendar and schedule posts using Buffer (English + Armenian).",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "Not Started",
+      "due_date": "2026-08-20",
+      "next_action": "Draft content ideas and gather photos from the client or stock sources.",
+      "notes": "Include promotion cadence for weekend specials and reservation reminders; add simple UTM tracking suggestions."
+    },
+    {
+      "task_id": "T5",
+      "client": "Simulated - RealEstate Pro Karo Mkrtchyan",
+      "task": "Prepare a travel itinerary checklist and booking plan for client property visits (flights, hotels, local transport).",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Low",
+      "status": "Not Started",
+      "due_date": "2026-09-01",
+      "next_action": "Confirm travel dates, budget, and preferred airlines/hotels.",
+      "notes": "Provide printable itinerary and a one-page cost summary; include Armenian language directions for drivers if needed."
+    },
+    {
+      "task_id": "T6",
+      "client": "Simulated - GreenSteps NGO",
+      "task": "Build a lightweight donor/partner CRM in Notion and import an initial CSV of contacts.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "In Progress",
+      "due_date": "2026-08-30",
+      "next_action": "Map CSV columns to CRM fields and run a test import on a sample of 20 records.",
+      "notes": "Include tags for donor status, communication history, next steps, and a simple donation pipeline view."
+    },
+    {
+      "task_id": "T7",
+      "client": "Simulated - Freelance Designer Anna Petrosyan",
+      "task": "Create an invoice template and configure a Stripe payment link; document the invoicing SOP.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "Not Started",
+      "due_date": "2026-08-22",
+      "next_action": "Draft invoice template in Google Docs and create a test Stripe checkout link.",
+      "notes": "Include late-fee policy and guidance for applying taxes; prepare a one-page client-facing invoice usage guide."
+    },
+    {
+      "task_id": "T8",
+      "client": "Simulated - Remote Startup StreakLabs",
+      "task": "Design and test an automation: new lead email -> add to CRM -> Slack notification.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "Blocked",
+      "due_date": "2026-08-25",
+      "next_action": "Request Zapier/Make API credentials and preferred Slack channel from the client.",
+      "notes": "Automation will use Gmail filters, Zapier (or Make) to create CRM entries and post structured Slack alerts; blocked until credentials provided."
+    },
+    {
+      "task_id": "T9",
+      "client": "Simulated - Yerevan Boutique Co.",
+      "task": "Set up a weekly sales & appointments dashboard in Google Data Studio connected to Google Sheets.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "In Progress",
+      "due_date": "2026-08-14",
+      "next_action": "Connect Sheets to Data Studio and configure sales by day and appointment no-show metrics.",
+      "notes": "Dashboard includes quick filters for date range and service type; include exportable PDF report template."
+    },
+    {
+      "task_id": "T10",
+      "client": "Internal - Sergey VA SOP Library (Simulated)",
+      "task": "Draft a standard operating procedure (SOP) for calendar management, timezone rules, and appointment confirmations.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "In Progress",
+      "due_date": "2026-08-16",
+      "next_action": "Outline SOP sections: booking, rescheduling, cancellations, timezone handling (AMT UTC+4).",
+      "notes": "SOP will be reusable across clients; include sample email scripts and confirmation template."
+    },
+    {
+      "task_id": "T11",
+      "client": "Simulated - Group Training (Open Invite)",
+      "task": "Prepare a 30-minute virtual workshop on AI prompt best practices for small teams, including hands-on prompts.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "Not Started",
+      "due_date": "2026-09-05",
+      "next_action": "Draft slide deck outline and select 6 practical prompts to demo.",
+      "notes": "Session will be bilingual; include live-demo prompts for email subject lines and scheduling workflows."
+    },
+    {
+      "task_id": "T12",
+      "client": "Internal - Market Research (Simulated)",
+      "task": "Conduct a competitive pricing survey for virtual assistant services in Armenia and nearby remote markets.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Low",
+      "status": "Complete",
+      "due_date": "2026-08-01",
+      "next_action": "Summarize findings in a one-page competitive positioning doc.",
+      "notes": "Completed as independent simulated research; results used to inform pricing recommendations in the portfolio."
+    },
+    {
+      "task_id": "T13",
+      "client": "Simulated - Ararat Cafe",
+      "task": "Localize reservation and customer service templates for Armenian and English audiences (email + SMS).",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "Not Started",
+      "due_date": "2026-08-28",
+      "next_action": "Draft bilingual reservation confirmation and cancellation templates for review.",
+      "notes": "Include polite phrasing differences and short SMS variants to fit character limits."
+    },
+    {
+      "task_id": "T14",
+      "client": "Simulated - RealEstate Pro Karo Mkrtchyan",
+      "task": "Implement Calendly booking page and sync with Google Calendar for property viewings.",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "Medium",
+      "status": "In Progress",
+      "due_date": "2026-08-12",
+      "next_action": "Finalize availability windows and integrate Calendly with Karo's calendar.",
+      "notes": "Include pre-meeting questions and automatic buffer times between appointments."
+    },
+    {
+      "task_id": "T15",
+      "client": "Internal - Sergey VA Tools (Simulated)",
+      "task": "Create a prompt library and 20 canned responses for frequent email types (intro, reschedule, follow-up, invoices).",
+      "owner": "Sergey Hakobyan (Independent simulation)",
+      "priority": "High",
+      "status": "In Progress",
+      "due_date": "2026-08-20",
+      "next_action": "Assemble 10 high-priority prompts and test in Gmail drafts; expand to 20.",
+      "notes": "Library will be tagged by category and include short usage guidance for speed and consistency."
+    }
+  ],
+  "clients": [
+    {
+      "client": "Simulated - Yerevan Boutique Co.",
+      "contact": "Naira Grigoryan — naira.simulated@yerevanboutique.sim — +374-91-000-001",
+      "service": "Calendar & sales dashboard, onboarding",
+      "last_contact": "2026-07-30",
+      "next_follow_up": "2026-08-12",
+      "status": "Onboarding"
+    },
+    {
+      "client": "Simulated - Remote Startup StreakLabs",
+      "contact": "Arman Sargsyan (CTO) — arman.streak.simulated@streaklabs.sim — +1-555-0101",
+      "service": "Drive structure, automations, team admin (remote)",
+      "last_contact": "2026-07-28",
+      "next_follow_up": "2026-08-10",
+      "status": "Active"
+    },
+    {
+      "client": "Simulated - Freelance Designer Anna Petrosyan",
+      "contact": "Anna Petrosyan — anna.designer.simulated@example.com — +374-91-222-333",
+      "service": "Email templates, invoicing, SOPs",
+      "last_contact": "2026-07-29",
+      "next_follow_up": "2026-08-15",
+      "status": "Active"
+    },
+    {
+      "client": "Simulated - GreenSteps NGO",
+      "contact": "Mariam Hovhannisyan — mariam.green.simulated@greensteps.sim — +374-10-555-666",
+      "service": "Donor CRM setup, reporting",
+      "last_contact": "2026-07-25",
+      "next_follow_up": "2026-08-20",
+      "status": "Active"
+    },
+    {
+      "client": "Simulated - Ararat Cafe",
+      "contact": "Vardan Abrahamyan — vardan.ararat.simulated@araratcafe.sim — +374-10-777-888",
+      "service": "Social content scheduling, bilingual communications",
+      "last_contact": "2026-07-27",
+      "next_follow_up": "2026-08-18",
+      "status": "Prospect"
+    },
+    {
+      "client": "Simulated - RealEstate Pro Karo Mkrtchyan",
+      "contact": "Karo Mkrtchyan — karo.real.simulated@example.com — +374-93-444-555",
+      "service": "Appointment booking, travel coordination",
+      "last_contact": "2026-07-31",
+      "next_follow_up": "2026-08-12",
+      "status": "Active"
+    }
+  ],
+  "workflow": [
+    "Intake: Send a short Google Form + welcome email to confirm scope, access, and priorities.",
+    "Account Setup: Create folder structure, shared drives, and standard naming conventions.",
+    "Scheduling: Configure Calendly/GCal availability, buffer times, and timezone rules (AMT UTC+4).",
+    "Email Triage: Establish filters, canned responses, and a daily priority inbox routine.",
+    "Automation: Design simple automations (lead -> CRM -> Slack) using Zapier or Make; test on sample data.",
+    "Documentation: Draft SOPs for recurring tasks and store in the shared drive / Notion.",
+    "Training & Handoff: Run a short workshop or one-on-one demo and deliver a one-page cheat sheet.",
+    "Reporting & Review: Deliver weekly dashboard snapshots and a monthly process review to refine the workflow."
+  ]
+}

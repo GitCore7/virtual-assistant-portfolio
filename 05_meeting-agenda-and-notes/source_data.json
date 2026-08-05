@@ -1,0 +1,118 @@
+{
+  "title": "Weekly Operations Meeting — Sergey Hakobyan (Simulated VA)",
+  "scenario": "Independent simulated project: Sergey Hakobyan is an AI-powered Virtual Assistant based in Yerevan, Armenia. This simulated weekly operations meeting was run as a practice exercise to design and document scalable operational processes for a small VA business. It is not paid client work. Objectives: streamline client onboarding, improve task triage and SLA adherence, prioritize automation work, and set measurable KPIs for the next 4 weeks.",
+  "skills": [
+    "Operations management",
+    "Client onboarding",
+    "Task triage and SLA design",
+    "Process documentation",
+    "Workflow automation (Zapier/Make)",
+    "Basic analytics and KPI tracking",
+    "Cross-cultural communication (English/Armenian)",
+    "Email and calendar management",
+    "Project coordination"
+  ],
+  "agenda": [
+    {
+      "time": "0:00 - 5:00",
+      "topic": "Welcome and status check",
+      "owner": "Sergey Hakobyan (Owner)",
+      "objective": "Confirm attendance, review meeting goal, surface urgent items."
+    },
+    {
+      "time": "5:00 - 15:00",
+      "topic": "Weekly metrics review",
+      "owner": "Ani Grigoryan (Operations Coordinator - simulated)",
+      "objective": "Review response time, task completion rate, open ticket count, and billing accuracy for the last 7 days."
+    },
+    {
+      "time": "15:00 - 25:00",
+      "topic": "Client onboarding and active cases",
+      "owner": "Hasmik Khachatryan (Client Liaison - simulated)",
+      "objective": "Highlight new clients in onboarding pipeline, remove blockers, confirm documentation and welcome email templates."
+    },
+    {
+      "time": "25:00 - 35:00",
+      "topic": "Automation and efficiency initiatives",
+      "owner": "Levon Sargsyan (Automation Engineer - simulated)",
+      "objective": "Prioritize automations (invoicing, task triage rules, calendar sync) and agree on next steps for implementation."
+    },
+    {
+      "time": "35:00 - 40:00",
+      "topic": "Risks, blockers and resource allocation",
+      "owner": "Sergey Hakobyan (Owner)",
+      "objective": "Identify any capacity issues, SLA risks, or tooling constraints that require resource changes."
+    },
+    {
+      "time": "40:00 - 45:00",
+      "topic": "Wrap-up and action items",
+      "owner": "Sergey Hakobyan (Owner)",
+      "objective": "Confirm decisions, assign action items, set next meeting date and primary agenda focus."
+    }
+  ],
+  "meeting_notes": [
+    {
+      "topic": "Welcome and status check",
+      "discussion": "Meeting opened on time. No urgent client escalations were raised. Participants confirmed availability for the weekly slot on Wednesdays at 10:00 AM Yerevan time (UTC+4). Sergey emphasized the goal to reduce average response time to client requests.",
+      "decision": "Keep weekly meeting time unchanged; prioritize response-time improvements in this sprint."
+    },
+    {
+      "topic": "Weekly metrics review",
+      "discussion": "Ani presented last week's metrics: average initial response time = 7.8 hours; task completion rate within SLA = 82%; open support tickets = 6; invoicing accuracy errors = 2 (minor). Revenue per active client stable but low on 2 pilot clients.",
+      "decision": "Target: reduce initial response time to < 4 hours and improve on-time task completion to 92% within two weeks. Ani will add these KPIs to the dashboard and report weekly."
+    },
+    {
+      "topic": "Client onboarding and active cases",
+      "discussion": "There are three new simulated clients in onboarding; two onboarding flows blocked by missing access credentials; welcome email template needs clearer next steps. Hasmik proposed adding a credentials checklist and an automated reminder at day 2 if items are missing.",
+      "decision": "Adopt credentials checklist and 48-hour reminder step in onboarding. Update the welcome email to include a clear checklist link. Hasmik to draft updated template."
+    },
+    {
+      "topic": "Automation and efficiency initiatives",
+      "discussion": "Levon proposed three priority automations: (1) automatic invoicing trigger when task board status 'Billing Ready'; (2) rule-based triage that labels incoming messages by priority keywords; (3) calendar sync to avoid double-booking. Estimated implementation: 4–8 hours for invoicing and triage each, 2 hours for calendar sync. Discussed using Zapier for invoicing and Make for complex triage rules.",
+      "decision": "Approve implementation of automation #1 invoicing and #2 triage as priority. Use Zapier for invoicing (cheaper for invoices -> accounting export) and Make for the triage workflow due to conditional logic. Levon to build first drafts in a sandbox account."
+    },
+    {
+      "topic": "Risks, blockers and resource allocation",
+      "discussion": "Capacity issues: Ani is at 75% utilization and cannot pick up extra admin tasks this week. Risk: SLA slip if more high-priority tickets arrive. Consider short-term support from a contractor. Discussed budget for one 10-hour support block.",
+      "decision": "Approve hiring a simulated part-time admin contractor for a 10-hour block this week if high-priority tickets rise above 8 open. Sergey to confirm budget and onboarding steps for the contractor if needed."
+    },
+    {
+      "topic": "Wrap-up and action items",
+      "discussion": "Reviewed assigned actions, due dates, and owners. Confirmed next week's primary agenda: automation progress and KPI trends. Next meeting scheduled for 2026-08-12 at 10:00 AM Yerevan time.",
+      "decision": "All attendees accepted assignments. Next meeting items: automation demos and KPI dashboard review."
+    }
+  ],
+  "action_items": [
+    {
+      "owner": "Ani Grigoryan (Operations Coordinator - simulated)",
+      "action": "Add response time and on-time completion KPIs to the shared dashboard; configure weekly email summary report.",
+      "due_date": "2026-08-10",
+      "status": "Not started"
+    },
+    {
+      "owner": "Hasmik Khachatryan (Client Liaison - simulated)",
+      "action": "Draft updated welcome email and credentials checklist; prepare copy and link for onboarding flow.",
+      "due_date": "2026-08-09",
+      "status": "In progress"
+    },
+    {
+      "owner": "Levon Sargsyan (Automation Engineer - simulated)",
+      "action": "Build sandbox Zapier workflow for automated invoicing trigger and Make scenario for rule-based message triage; provide demo links.",
+      "due_date": "2026-08-11",
+      "status": "Not started"
+    },
+    {
+      "owner": "Sergey Hakobyan (Owner)",
+      "action": "Confirm budget for a 10-hour contractor support block and prepare contractor onboarding checklist if approved.",
+      "due_date": "2026-08-08",
+      "status": "Not started"
+    },
+    {
+      "owner": "All attendees",
+      "action": "Review meeting notes and confirm or request changes by replying to the follow-up email.",
+      "due_date": "2026-08-06",
+      "status": "Not started"
+    }
+  ],
+  "follow_up_email": "Subject: Follow-up: Weekly Operations Meeting (Simulated) — Actions & Next Steps\n\nHello team,\n\nThank you for attending today's simulated weekly operations meeting for Sergey Hakobyan (AI Virtual Assistant). This is independent simulated work and not client-paid. Below is a concise summary of decisions, assigned actions, and next meeting details.\n\nKey decisions\n- Maintain weekly meeting on Wednesdays at 10:00 AM Yerevan time (UTC+4).\n- Sprint targets: reduce average initial response time to < 4 hours and raise on-time task completion to 92% within two weeks.\n- Update onboarding: add credentials checklist + 48-hour automated reminder; update welcome email template.\n- Prioritize automations: (1) automated invoicing trigger via Zapier, (2) message triage via Make. Levon to build sandbox flows.\n- Approve conditional hire of a 10-hour admin contractor if open tickets exceed 8; Sergey to confirm budget.\n\nAssigned action items (owner — action — due date)\n- Ani Grigoryan — Add KPIs (response time, on-time completion) to shared dashboard and enable weekly email summary — due 2026-08-10.\n- Hasmik Khachatryan — Draft updated welcome email and credentials checklist for onboarding — due 2026-08-09.\n- Levon Sargsyan — Build sandbox Zapier invoice trigger and Make triage scenario; share demo links — due 2026-08-11.\n- Sergey Hakobyan — Confirm budget for 10-hour contractor block and prepare onboarding checklist if approved — due 2026-08-08.\n- All attendees — Review meeting notes and reply with confirmations or corrections — due 2026-08-06.\n\nNext meeting\n- Date & time: 2026-08-12 at 10:00 AM Yerevan time (UTC+4).\n- Primary agenda: automation demos (Zapier/Make) and KPI dashboard review.\n\nFiles & resources (simulated)\n- KPI dashboard (simulated): [link placeholder]\n- Onboarding checklist template (simulated): [link placeholder]\n- Zapier/Make sandbox account details (simulated): [link placeholder]\n\nPlease reply to this email to confirm your assigned items or to request adjustments. If you expect capacity issues before the contractor approval deadline (2026-08-08), flag immediately so Sergey can authorize the contingency.\n\nThanks,\n\nSergey Hakobyan\nAI-powered Virtual Assistant (simulated independent project)\nYerevan, Armenia\nsergey.hakobyan@example.com\n\nNote: This meeting and all referenced items are part of an independent simulation for portfolio and process development purposes and were not executed as paid client work."
+}

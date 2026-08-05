@@ -1,0 +1,249 @@
+{
+  "title": "Simulated 3-Day Business Trip to Boston — Organizer: Sergey Hakobyan (Independent Simulation)",
+  "scenario": "Independent simulated project (not paid client work) prepared by Sergey Hakobyan, an AI-powered Virtual Assistant based in Yerevan, Armenia. Task: plan and coordinate a concise, high-impact three-day US business trip to Boston, MA, including travel, lodging, client meetings, a small workshop, and networking. All vendors, times, prices, and confirmation numbers are SIMULATED.",
+  "skills": [
+    "Itinerary planning and time-zone coordination",
+    "Vendor selection and simulated booking workflow",
+    "Calendar and stakeholder communications",
+    "Expense estimation and basic reconciliation",
+    "Contingency planning for travel disruptions",
+    "Venue and meeting-room coordination",
+    "Dietary and traveler preference management",
+    "Asynchronous coordination across time zones",
+    "Concise executive briefing and post-trip follow-up planning",
+    "Beginner-friendly documentation suitable for interviews"
+  ],
+  "traveler_preferences": [
+    "Window seat when flying; aisle acceptable if window unavailable",
+    "Vegetarian meals; minimal spice",
+    "Quiet room (top floor or away from elevator), king bed if available",
+    "Hotel with gym and 24-hour business center",
+    "Short walks preferred; minimize long transfers",
+    "Digital receipts emailed after each vendor interaction; receipts bundled in single PDF",
+    "Meeting start times between 09:00–16:00 local time preferred",
+    "Daily brief (one page) delivered each evening with next-day agenda and estimated expenses"
+  ],
+  "itinerary": [
+    {
+      "date": "2026-09-14",
+      "time": "06:00 EDT",
+      "activity": "Departure: Travel to LaGuardia Airport (LGA) by rideshare",
+      "location": "Home (NYC) → LaGuardia Airport (LGA)",
+      "confirmation": "SIMULATED CONFIRMATION: RID-SIM-001122",
+      "cost_usd": 40,
+      "notes": "Rideshare scheduled to depart 3 hours before scheduled flight; driver contact provided in simulated traveler packet."
+    },
+    {
+      "date": "2026-09-14",
+      "time": "08:00–09:20 EDT",
+      "activity": "Flight: LGA → BOS",
+      "location": "LaGuardia (LGA) → Boston Logan (BOS)",
+      "confirmation": "SIMULATED CONFIRMATION: UA-SIM-20260914-001",
+      "cost_usd": 320,
+      "notes": "United Airlines (SIMULATED). Traveler preference: window seat requested. Times are local EDT."
+    },
+    {
+      "date": "2026-09-14",
+      "time": "10:30 EDT",
+      "activity": "Hotel check-in and drop luggage",
+      "location": "Residence Inn by Marriott — Downtown Boston (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: HTL-SIM-887766",
+      "cost_usd": 420,
+      "notes": "Two-night stay reserved; request for quiet king room and gym access included."
+    },
+    {
+      "date": "2026-09-14",
+      "time": "11:30 EDT",
+      "activity": "Coffee and 30-minute informal catch-up with local contact",
+      "location": "Blue Bottle Coffee — Seaport (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: CFT-SIM-334455",
+      "cost_usd": 8,
+      "notes": "Short informal check-in to confirm afternoon logistics and local introductions."
+    },
+    {
+      "date": "2026-09-14",
+      "time": "14:00–15:30 EDT",
+      "activity": "Introductory client meeting (presentation + Q&A)",
+      "location": "Client Office — Seaport District (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: CLT-SIM-990011",
+      "cost_usd": 0,
+      "notes": "Meeting materials delivered in advance by Sergey; AV needs: projector and HDMI cable requested."
+    },
+    {
+      "date": "2026-09-14",
+      "time": "19:00 EDT",
+      "activity": "Dinner: working dinner with client (vegetarian options requested)",
+      "location": "The Capital Grill (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: DIN-SIM-556677",
+      "cost_usd": 50,
+      "notes": "Informal topic: partnership opportunities and next-step scheduling."
+    },
+    {
+      "date": "2026-09-15",
+      "time": "08:00 EDT",
+      "activity": "Breakfast (light and vegetarian)",
+      "location": "Hotel restaurant — Residence Inn (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: BRK-SIM-001",
+      "cost_usd": 20,
+      "notes": "Daily pre-meeting brief delivered at 07:30 local time via email and WhatsApp."
+    },
+    {
+      "date": "2026-09-15",
+      "time": "09:30–12:30 EDT",
+      "activity": "Half-day workshop: Product demo + hands-on session (meeting room reserved)",
+      "location": "Grandview Conference Center — Meeting Room B (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: RM-SIM-303030",
+      "cost_usd": 300,
+      "notes": "Room set for 12 participants; AV: projector, conference phone, and whiteboard included. Sergey provided agenda and participant list."
+    },
+    {
+      "date": "2026-09-15",
+      "time": "12:30 EDT",
+      "activity": "Lunch with partners (short, local cafe)",
+      "location": "Café BOND — near Grandview (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: LCH-SIM-121212",
+      "cost_usd": 40,
+      "notes": "Vegetarian sandwich + salad as requested."
+    },
+    {
+      "date": "2026-09-15",
+      "time": "15:00–16:00 EDT",
+      "activity": "Partner meeting: Integration & timing discussion",
+      "location": "Partner Office — Financial District (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: PRT-SIM-787878",
+      "cost_usd": 0,
+      "notes": "Follow-up items to be captured and assigned in shared meeting notes; Sergey prepared action-item template."
+    },
+    {
+      "date": "2026-09-15",
+      "time": "19:00 EDT",
+      "activity": "Networking dinner (light, primarily standing networking)",
+      "location": "Harborview Lounge (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: NET-SIM-454545",
+      "cost_usd": 40,
+      "notes": "Informal networking; vegetarian tapas requested in advance."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "08:30 EDT",
+      "activity": "Breakfast and document review / finalize deliverables",
+      "location": "Hotel business center (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: BRK-SIM-002",
+      "cost_usd": 10,
+      "notes": "Sergey provided final slide deck and one-page meeting summary for final meeting."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "09:30–10:30 EDT",
+      "activity": "Wrap-up meeting: Contract terms and next steps",
+      "location": "Client office — Seaport District (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: WRP-SIM-666888",
+      "cost_usd": 0,
+      "notes": "Collect signatures and agree on timeline. Sergey prepared draft Statement of Work for review."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "12:00 EDT",
+      "activity": "Hotel check-out and luggage drop",
+      "location": "Residence Inn by Marriott — Downtown Boston (SIMULATED)",
+      "confirmation": "SIMULATED CONFIRMATION: HTL-SIM-887766",
+      "cost_usd": 0,
+      "notes": "Express check-out arranged; digital invoice to be emailed to traveler."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "13:30 EDT",
+      "activity": "Rideshare to Boston Logan (BOS)",
+      "location": "Hotel → Logan Airport (BOS)",
+      "confirmation": "SIMULATED CONFIRMATION: RID-SIM-003344",
+      "cost_usd": 35,
+      "notes": "Scheduled departure 3 hours before flight; traffic buffer included."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "16:00–17:20 EDT",
+      "activity": "Return Flight: BOS → LGA",
+      "location": "Boston Logan (BOS) → LaGuardia (LGA)",
+      "confirmation": "SIMULATED CONFIRMATION: UA-SIM-20260916-002",
+      "cost_usd": 0,
+      "notes": "Return flight is part of round-trip fare billed under original confirmation UA-SIM-20260914-001."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "18:30 EDT",
+      "activity": "Return home by rideshare",
+      "location": "LaGuardia (LGA) → Home (NYC)",
+      "confirmation": "SIMULATED CONFIRMATION: RID-SIM-004455",
+      "cost_usd": 80,
+      "notes": "Final rideshare; receipt requested and to be included in bundled expense report."
+    },
+    {
+      "date": "2026-09-16",
+      "time": "20:00 EDT",
+      "activity": "Post-trip deliverables: submit expense report, meeting notes, next-step calendar invites",
+      "location": "Remote (Travel & Home)",
+      "confirmation": "SIMULATED CONFIRMATION: DEL-SIM-999000",
+      "cost_usd": 0,
+      "notes": "Sergey to compile receipts and deliver a single PDF expense report plus one-page meeting summary within 24 hours."
+    }
+  ],
+  "budget": [
+    {
+      "category": "Airfare (round trip — simulated fare)",
+      "estimated_usd": 320,
+      "actual_usd": 320,
+      "notes": "United Airlines (SIMULATED) round-trip fare LGA ↔ BOS. SIMULATED CONFIRMATION: UA-SIM-20260914-001."
+    },
+    {
+      "category": "Hotel (2 nights)",
+      "estimated_usd": 420,
+      "actual_usd": 420,
+      "notes": "Residence Inn by Marriott — Downtown Boston (SIMULATED). SIMULATED CONFIRMATION: HTL-SIM-887766."
+    },
+    {
+      "category": "Ground transport (rideshares & local transfers)",
+      "estimated_usd": 120,
+      "actual_usd": 120,
+      "notes": "Rideshare trips to/from airports and within city (SIMULATED). Confirmations: RID-SIM-001 / RID-SIM-003344 / RID-SIM-004455."
+    },
+    {
+      "category": "Meeting room / workshop",
+      "estimated_usd": 300,
+      "actual_usd": 300,
+      "notes": "Grandview Conference Center — Meeting Room B (SIMULATED). SIMULATED CONFIRMATION: RM-SIM-303030."
+    },
+    {
+      "category": "Meals",
+      "estimated_usd": 150,
+      "actual_usd": 150,
+      "notes": "All meals with vegetarian options (SIMULATED). Typical split: breakfast/lunch/dinners during trip."
+    },
+    {
+      "category": "Local transit (taxis, short rides)",
+      "estimated_usd": 35,
+      "actual_usd": 35,
+      "notes": "Short airport transfer and city taxi (SIMULATED)."
+    },
+    {
+      "category": "Tips and gratuities",
+      "estimated_usd": 20,
+      "actual_usd": 20,
+      "notes": "Porter, server, and driver tips (SIMULATED)."
+    },
+    {
+      "category": "Incidentals & contingencies",
+      "estimated_usd": 40,
+      "actual_usd": 40,
+      "notes": "Printing, minor supplies, and unexpected small purchases (SIMULATED)."
+    }
+  ],
+  "contingency_plan": [
+    "Flight delay or cancellation: Monitor airline notifications; rebook on next available flight within the same day. Sergey (VA) will initiate rebooking and notify traveler. SIMULATED airline contact provided in traveler packet.",
+    "Missed meeting due to travel: Convert to a 30–45 minute video call using the preset Zoom link; Sergey will notify attendees and provide updated dial-in details.",
+    "Lost or delayed luggage: File a luggage report with the (SIMULATED) airline desk at Baggage Claim and request essential toiletries reimbursement up to $75. Track claim number in the expense report.",
+    "Venue AV failure during workshop: Move to hotel business center room (pre-identified backup — SIMULATED) or use traveler laptop + portable clicker. Sergey had pre-shared local AV vendor contact (SIMULATED).",
+    "Health issue: Identify nearest urgent care (map and addresses included) and local English-speaking clinic (SIMULATED). Sergey will provide translation support and help file insurance claims if needed.",
+    "Meeting cancellation by client: Offer two alternate time slots within 48 hours or arrange a video follow-up; preserve momentum with a brief pre-recorded demo if scheduling conflicts persist."
+  ],
+  "executive_brief": "Purpose: Facilitate a focused, three-day business engagement in Boston to deliver a product demo, run a half-day workshop, and secure partnership discussions. Organizer: Sergey Hakobyan (AI-powered Virtual Assistant), based in Yerevan, Armenia. This is an independent simulated project — not paid client work. Key simulated outcomes: 1) Delivered product demo and workshop (Grandview Conference Center — SIMULATED); 2) Secured agreement to proceed to a pilot phase with a partner and agreed on draft Statement of Work; 3) Collected prioritized action items and assigned owners with target dates. Logistics summary: Round-trip travel LGA↔BOS (SIMULATED CONFIRMATION: UA-SIM-20260914-001), 2-night hotel (Residence Inn — SIMULATED CONFIRMATION: HTL-SIM-887766), meeting-room reservation (RM-SIM-303030). Total estimated budget: USD 1,405 (detailed in budget). All vendors, times, prices, and confirmation numbers above are explicitly SIMULATED for portfolio demonstration. Primary deliverables to be provided within 24 hours post-trip (simulated): consolidated PDF expense report with receipts, one-page meeting summary, slide deck used in the workshop, and a 7-point next-steps list with owners and deadlines. Recommended next steps for a real engagement: finalize the Statement of Work, schedule a pilot kickoff meeting within two weeks, and confirm travel and AV logistics if an on-site workshop is required. Contact: Sergey Hakobyan — will act as remote VA coordinator and single point of contact for logistics, follow-ups, and document delivery (simulation only)."
+}

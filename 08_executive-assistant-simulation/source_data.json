@@ -1,0 +1,161 @@
+{
+  "title": "Simulated Independent Workday — Sergey Hakobyan, AI-powered Virtual Assistant (Yerevan, Armenia)",
+  "scenario": "This is a simulated, independent portfolio project created for demonstration and interview preparation. Sergey Hakobyan (virtual assistant) managed a busy single workday handling scheduling, travel research, invoice follow-up, content drafting, and administrative tasks. All work here is simulated and not paid client work.",
+  "skills": [
+    "Email triage and professional correspondence",
+    "Calendar and meeting management (time zones, conflicts)",
+    "Travel research and booking preparation",
+    "Prioritization and escalation",
+    "Basic slide drafting and editing",
+    "Data entry and CRM updates",
+    "Translation (Armenian ↔ English) and document proofreading",
+    "Expense reporting and invoice tracking",
+    "Social media copy drafting and scheduling",
+    "Workflow automation and reminders"
+  ],
+  "incoming_requests": [
+    {
+      "time_received": "08:10",
+      "request": "Reschedule the 10:00 product sync to 11:00; one attendee reported a conflict and asked for options.",
+      "source": "Email",
+      "priority": "High",
+      "decision": "Propose alternatives and tentatively update calendar",
+      "result": "Simulated: Sent an email offering 11:00 or 11:30 and tentatively moved the event to 11:00 pending confirmation. Added a calendar note with attendee conflict and set follow-up reminder for 8:45."
+    },
+    {
+      "time_received": "08:25",
+      "request": "Book last-minute travel to Tbilisi tonight; need options and estimated costs.",
+      "source": "Slack (founder)",
+      "priority": "Urgent",
+      "decision": "Research options and request budget approval",
+      "result": "Simulated: Compiled three travel options (flight + hotel combinations) with total costs and fastest itinerary. Sent options with recommended choice and an approval request noting cancellation windows and estimated booking time."
+    },
+    {
+      "time_received": "08:40",
+      "request": "Prepare a 5-slide weekly metrics summary for internal review by 12:30.",
+      "source": "Email",
+      "priority": "High",
+      "decision": "Accept and start drafting using templates",
+      "result": "Simulated: Drafted a 5-slide deck (overview, top KPIs, highlights, risks, next steps) using a standard template. Shared a draft link for feedback and left comments for data verification."
+    },
+    {
+      "time_received": "09:00",
+      "request": "Client call at 09:30—prepare agenda, dial-in, and brief talking points.",
+      "source": "Calendar invite / Email",
+      "priority": "High",
+      "decision": "Prepare and distribute agenda immediately",
+      "result": "Simulated: Created a short agenda, added dial-in details, attached 2-slide context brief, and sent to participants. Set a 10-minute reminder and prepared 3 talking points for the host."
+    },
+    {
+      "time_received": "09:15",
+      "request": "Vendor sent an overdue invoice and asked for payment today to avoid a service hold.",
+      "source": "Email",
+      "priority": "Urgent",
+      "decision": "Escalate to finance with full invoice summary and recommend payment options",
+      "result": "Simulated: Prepared an invoice summary (amount, due date, vendor contact, invoice number), attached scanned copy, and escalated to the finance contact with a recommended payment path and a note about budget constraints from earlier travel request."
+    },
+    {
+      "time_received": "10:00",
+      "request": "Social post copy and image for product launch at 15:00. Need copy and image suggestions.",
+      "source": "Slack (marketing)",
+      "priority": "Medium",
+      "decision": "Draft copy and propose images; schedule for approval",
+      "result": "Simulated: Drafted 3 short post variants optimized for LinkedIn and Instagram, selected two candidate images from the asset library, and scheduled a 14:00 approval reminder. Noted optimal posting times and hashtags."
+    },
+    {
+      "time_received": "10:30",
+      "request": "Confirm a personal medical appointment for 14:00 this afternoon.",
+      "source": "Voicemail",
+      "priority": "Low",
+      "decision": "Confirm appointment and update calendar",
+      "result": "Simulated: Called the clinic using provided details, confirmed the 14:00 slot, added it to the calendar with location and required documents, and set a 60-minute buffer reminder for travel time."
+    },
+    {
+      "time_received": "11:00",
+      "request": "Update the CRM with 12 new leads collected at yesterday's event, attach scanned business cards.",
+      "source": "Email",
+      "priority": "Medium",
+      "decision": "Batch-enter leads and attach scans",
+      "result": "Simulated: Created 12 lead records in the CRM with contact details, company, and tags. Uploaded scanned business card images and left a note indicating follow-up timeframe. Flagged 3 leads as high-priority for outreach."
+    },
+    {
+      "time_received": "11:45",
+      "request": "Executive requests last-minute slide edits for the 12:30 board meeting (urgent formatting and two content changes).",
+      "source": "Slack (executive)",
+      "priority": "Urgent",
+      "decision": "Prioritize executive edits and defer lower-priority metrics refinement",
+      "result": "Simulated: Implemented requested edits, standardized fonts and charts, exported revised PDF, and delivered to the executive with time-stamped change notes. Noted that the weekly metrics slides (from 08:40 request) would be updated after board materials were finalized."
+    },
+    {
+      "time_received": "12:15",
+      "request": "Translate a short visa form (Armenian → English) and return it within an hour.",
+      "source": "Email",
+      "priority": "High",
+      "decision": "Accept and translate immediately",
+      "result": "Simulated: Completed a clear, proofread English translation with a translation note explaining ambiguous proper nouns. Returned the translated document and requested confirmation on name spellings."
+    },
+    {
+      "time_received": "13:00",
+      "request": "Supplier asked to confirm a delivery that is scheduled for today and requested proof of payment.",
+      "source": "Phone",
+      "priority": "High",
+      "decision": "Confirm delivery schedule and inform finance about payment follow-up",
+      "result": "Simulated: Confirmed delivery time with the supplier, added delivery confirmation to the procurement tracker, and sent the supplier's payment request to finance with a note tying it to the earlier overdue invoice escalation."
+    },
+    {
+      "time_received": "14:30",
+      "request": "Prepare an expense report for the previous month for reimbursement (attach receipts, categorize expenses).",
+      "source": "Email",
+      "priority": "Medium",
+      "decision": "Draft expense report and request missing receipts if any",
+      "result": "Simulated: Compiled receipts, categorized expenses (travel, meals, subscriptions), created a draft expense report spreadsheet, and requested two missing receipts. Marked the report as ready for finance review pending receipt confirmation."
+    },
+    {
+      "time_received": "15:15",
+      "request": "Set up automated monthly reminders for subscription renewals (three subscriptions).",
+      "source": "Slack",
+      "priority": "Low",
+      "decision": "Create calendar automations and document renewal dates",
+      "result": "Simulated: Configured recurring calendar events with reminders 30 and 7 days before renewal, documented provider contacts and subscription IDs in a shared spreadsheet, and informed the requester of the automation."
+    },
+    {
+      "time_received": "16:00",
+      "request": "Two stakeholders are double-booked at 16:30 for the same review slot — resolve conflict.",
+      "source": "Calendar alerts",
+      "priority": "Urgent",
+      "decision": "Mediate: propose split and poll availability; move one meeting to 17:00 after quick check",
+      "result": "Simulated: Sent a short poll to both stakeholders with three options (keep 16:30 with split agenda, move A to 17:00, or split into two 20-min sessions). Stakeholder B accepted 17:00; updated calendar invites and notified participants."
+    },
+    {
+      "time_received": "17:30",
+      "request": "Prepare brief talking points (one page) for tomorrow's investor call; deliver by 09:00 tomorrow.",
+      "source": "Direct message",
+      "priority": "High",
+      "decision": "Accept and prepare an initial draft for morning review",
+      "result": "Simulated: Drafted bullet-point talking points covering status, key metrics, ask, and Q&A prep. Saved draft in shared folder and scheduled a 09:00 delivery for review. Left notes on data sources to verify before finalizing."
+    }
+  ],
+  "end_of_day_report": "Simulated end-of-day summary: Managed 15 incoming requests with prioritization driven by deadlines, financial risk, and executive needs. Completed or substantially advanced 11 tasks (agenda prep, executive slide edits, CRM updates, translations, travel options, meeting conflict resolution, social copy draft, delivery confirmation, appointment confirmation, basic expense report draft, automation setup). Four items were escalated or deferred pending approvals (vendor payment, final travel booking, two expense receipts, and final metrics verification). Key artifacts (draft slides, travel options, invoice summary, CRM entries, expense draft, and talking points draft) were saved in the shared 'Simulated_Portfolio' folder. Follow-ups are scheduled for the next business day. This simulation is independent work and not paid client work.",
+  "decisions_explained": [
+    "Prioritized tasks by a simple triage: Urgent time-bound items (meetings starting soon, board materials, vendor holds) were handled first because they carry immediate operational risk.",
+    "When two high-importance tasks conflicted (e.g., travel booking vs. invoice payment), I escalated finance-related approvals to the appropriate contact and prepared all necessary documentation to reduce approval friction.",
+    "Executive requests with imminent deadlines (board meeting edits) were prioritized over lower-impact tasks; lower-priority work (social post scheduling, full metrics polish) was deferred in favor of mission-critical materials.",
+    "For urgent travel requests requiring budget approval, I provided clear, short options with pros/cons so decision-makers could act quickly rather than making unilateral bookings.",
+    "Tasks suitable for batching (CRM data entry, expense report) were grouped and completed in contiguous blocks to reduce context switching.",
+    "When stakeholder schedules conflicted, I proposed pragmatic options (split agenda, poll availability, or move one meeting) to minimize lost time while preserving meeting objectives.",
+    "I delegated or escalated where approvals or financial authority were required to avoid delays while preparing all supporting materials to expedite the approver's decision.",
+    "Low-priority but repetitive tasks (monthly reminders) were automated immediately so they would not recur as distractions."
+  ],
+  "quality_checks": [
+    "Confirmed time zones on all calendar changes and included UTC offset where cross-border meetings were possible.",
+    "Used a template for meeting agendas and slide decks; proofread slides for clarity, consistent fonts, and accurate data labels.",
+    "Verified invoice numbers, vendor names, and amounts before escalating to finance; attached scanned copies to the escalation email.",
+    "Saved all deliverables in a logically named shared folder and included a short changelog for slides and documents.",
+    "Captured confirmation screenshots (travel options, supplier delivery confirmation, appointment confirmation) and archived them with the related task.",
+    "Proofread translations and added translator notes for ambiguous proper nouns or legal terms.",
+    "Checked CRM entries for duplicate contacts and confirmed email formats; tagged high-priority leads for follow-up.",
+    "Ran spell-check and character-count checks for social copy and ensured images matched brand guidelines before suggesting a post.",
+    "Logged time spent per task in a simple tracker to record capacity and for post-simulation review.",
+    "Set automated reminders for all pending approvals and follow-ups to ensure no tasks were lost overnight."
+  ]
+}

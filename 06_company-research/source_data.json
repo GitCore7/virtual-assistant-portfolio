@@ -1,0 +1,196 @@
+{
+  "title": "Sergey: Simulated AI-Powered Virtual Assistant Pilot (Independent Project)",
+  "scenario": "Independent, self-initiated simulation to design, build, and evaluate a beginner-friendly AI virtual assistant prototype named 'Sergey' based in Yerevan, Armenia. Objective: demonstrate end-to-end capability to support small and mid-market SaaS companies with common user tasks (support triage, scheduling, onboarding guidance, billing inquiries). This is an independent simulated project for portfolio and interview preparation, not paid client work. Duration: 6 weeks (concept → prototype → evaluation). Key deliverables: intent taxonomy, annotated dataset, trained NLU prototype, conversation scripts, integration plan, and evaluation report with measurable KPIs.",
+  "skills": [
+    "Conversational design and UX writing",
+    "Intent and entity design (NLU)",
+    "Natural language processing (Python)",
+    "Prompt engineering for LLM-assisted fallbacks",
+    "Prototype implementation (Rasa / Hugging Face inference patterns)",
+    "API integration and webhook design",
+    "Data labeling and synthetic utterance generation",
+    "Localization (Armenian / Russian / English)",
+    "Evaluation metrics and A/B testing planning",
+    "Privacy, compliance, and security basics for chat assistants"
+  ],
+  "methodology": [
+    "Discovery & constraints (3 days): defined scope for SaaS use cases — support triage, appointment scheduling, basic billing help, onboarding checklist. Documented integration constraints (REST APIs, authentication patterns) and privacy requirements.",
+    "Persona & conversation mapping (4 days): created primary user personas (end-customer, trial user, admin) and mapped 12 canonical conversation flows (greet → intent detection → slot collection → resolve or escalate).",
+    "Intent taxonomy & dataset design (5 days): defined 60 intents grouped into Support, Product, Billing, Account, and Admin. Produced an annotated dataset of 1,200 example utterances across English, Armenian, and Russian (simulated examples).",
+    "Model & tooling selection (2 days): selected a lightweight open-source stack for the prototype (Rasa NLU for intent/entity classification, Hugging Face transformer for embeddings where needed, and an LLM-based fallback for complex queries).",
+    "Implementation & integration (10 days): implemented NLU pipelines, dialogue management stories, and two example webhook integrations (calendar scheduling and ticket creation). Built a simple web demo for interactive testing.",
+    "Evaluation & metrics (6 days): ran automated NLU tests, confusion matrix analysis, end-to-end conversation tests with 150 simulated sessions, and set KPIs (intent accuracy target ≥ 90%, fallback rate ≤ 8%, average resolution time reduction simulated at 35%).",
+    "Documentation & handoff (2 days): produced a deployment checklist, privacy checklist, sample API contracts, and a one-page executive summary for product stakeholders."
+  ],
+  "companies": [
+    {
+      "company": "NimbusDesk",
+      "industry": "Customer Support SaaS",
+      "location": "Yerevan, Armenia",
+      "employee_range": "10-50",
+      "website": "https://nimbusdesk.example.invalid",
+      "reason_fit": "Automates first-line support triage and ticket creation to reduce initial response times and support load for a small support team.",
+      "contact_role": "Customer Success Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "SchedlyPro",
+      "industry": "Appointment Scheduling SaaS",
+      "location": "Tbilisi, Georgia",
+      "employee_range": "5-25",
+      "website": "https://schedlypro.example.invalid",
+      "reason_fit": "Provides conversational scheduling and calendar integrations for companies that need simple natural-language booking flows.",
+      "contact_role": "Head of Product",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "LedgerFlow",
+      "industry": "Billing & Invoicing SaaS",
+      "location": "Berlin, Germany",
+      "employee_range": "20-80",
+      "website": "https://ledgerflow.example.invalid",
+      "reason_fit": "Handles basic billing queries and invoice lookups; reduces accountant intervention for common customer questions.",
+      "contact_role": "Finance Operations Lead",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "CourseCraft",
+      "industry": "E-learning SaaS",
+      "location": "Lisbon, Portugal",
+      "employee_range": "15-60",
+      "website": "https://coursecraft.example.invalid",
+      "reason_fit": "Supports students with onboarding flows, course navigation help, and automated FAQ answers across multiple languages.",
+      "contact_role": "Head of Student Success",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "DevStream",
+      "industry": "Developer Tools SaaS",
+      "location": "San Francisco, USA",
+      "employee_range": "50-200",
+      "website": "https://devstream.example.invalid",
+      "reason_fit": "Integrates with API keys and docs to answer developer onboarding questions and create boilerplate tickets for engineering.",
+      "contact_role": "Developer Relations Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "MarketPulse",
+      "industry": "Marketing Automation SaaS",
+      "location": "London, UK",
+      "employee_range": "30-120",
+      "website": "https://marketpulse.example.invalid",
+      "reason_fit": "Automates campaign status queries, basic reporting retrieval, and routing complex requests to marketing specialists.",
+      "contact_role": "Product Marketing Lead",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "ClinicCloud",
+      "industry": "Healthcare SaaS",
+      "location": "Yerevan, Armenia",
+      "employee_range": "10-45",
+      "website": "https://cliniccloud.example.invalid",
+      "reason_fit": "Provides appointment help and pre-visit checklists while preserving privacy requirements; useful as a HIPAA-like awareness prototype.",
+      "contact_role": "Operations Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "LeaseLogic",
+      "industry": "Property Management SaaS",
+      "location": "Istanbul, Turkey",
+      "employee_range": "8-40",
+      "website": "https://leaselogic.example.invalid",
+      "reason_fit": "Handles tenant inquiries, payment reminders, and simple maintenance ticket creation via conversational flows.",
+      "contact_role": "Account Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "HireSpark",
+      "industry": "Recruiting SaaS",
+      "location": "Kyiv, Ukraine",
+      "employee_range": "12-70",
+      "website": "https://hirespark.example.invalid",
+      "reason_fit": "Automates candidate pre-screening questions and schedules interviews, reducing manual coordination for small recruiting teams.",
+      "contact_role": "Recruitment Lead",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "SecureForms",
+      "industry": "Legal & Compliance SaaS",
+      "location": "Prague, Czechia",
+      "employee_range": "20-90",
+      "website": "https://secureforms.example.invalid",
+      "reason_fit": "Answers basic compliance FAQs and routes sensitive queries to human experts; used to prototype safe fallback behavior for legal topics.",
+      "contact_role": "Compliance Officer",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "AnalyticsZen",
+      "industry": "Analytics & BI SaaS",
+      "location": "Toronto, Canada",
+      "employee_range": "40-150",
+      "website": "https://analyticszen.example.invalid",
+      "reason_fit": "Provides guided access to dashboards and common report summaries using natural-language questions; reduces basic reporting requests for analysts.",
+      "contact_role": "Product Analyst",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "InvoiceMate",
+      "industry": "Accounting SaaS",
+      "location": "Warsaw, Poland",
+      "employee_range": "10-60",
+      "website": "https://invoicemate.example.invalid",
+      "reason_fit": "Helps users find invoice status, update billing addresses, and begin dispute flows through conversational verification steps.",
+      "contact_role": "Billing Specialist",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "Onboardly",
+      "industry": "HR & Onboarding SaaS",
+      "location": "Berlin, Germany",
+      "employee_range": "15-70",
+      "website": "https://onboardly.example.invalid",
+      "reason_fit": "Guides new hires through checklists, automates document reminders, and routes complex HR questions to admins.",
+      "contact_role": "HR Operations Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "IoTGrid",
+      "industry": "IoT Platform SaaS",
+      "location": "Seoul, South Korea",
+      "employee_range": "25-100",
+      "website": "https://iotgrid.example.invalid",
+      "reason_fit": "Answers device status queries and initiates common device-management tasks through authenticated conversational flows.",
+      "contact_role": "Technical Product Manager",
+      "verification_status": "Simulated dataset"
+    },
+    {
+      "company": "FeedbackLoop",
+      "industry": "User Research SaaS",
+      "location": "Barcelona, Spain",
+      "employee_range": "7-35",
+      "website": "https://feedbackloop.example.invalid",
+      "reason_fit": "Collects quick product feedback via chat, surfaces trends, and creates summary tickets for product teams.",
+      "contact_role": "Head of Research",
+      "verification_status": "Simulated dataset"
+    }
+  ],
+  "insights": [
+    "Domain-specific intents drastically improve accuracy: a targeted taxonomy (60 intents) outperformed a generic set in simulated tests by ~12 percentage points.",
+    "Multilingual support matters in Yerevan context: including Armenian and Russian utterances early reduces user friction for local SMBs.",
+    "Fallback strategies improve trust: pairing a conservative NLU threshold with an LLM-powered summary fallback kept escalation volume low while avoiding confident-but-wrong answers.",
+    "Small SaaS vendors often lack stable public APIs; designing webhook adapters and checklists for manual escalation is crucial for real-world adoption.",
+    "Privacy-aware design must be explicit: simulate data minimization, opt-in logging, and secure token exchange patterns in the prototype to demonstrate compliance readiness.",
+    "Incremental rollout is practical for SMBs: start with read-only and routing features (FAQ, scheduling) before enabling write operations (billing changes).",
+    "Quantifiable KPIs help interviews: show simulated outcomes such as intent accuracy target ≥ 90%, simulated reduction in average resolution time by 35%, and fallback rate ≤ 8%."
+  ],
+  "quality_checks": [
+    "NLU accuracy testing: holdout test set of 240 utterances (20% of dataset); pass threshold set at ≥ 90% intent classification accuracy.",
+    "Confusion matrix review: identify top 5 intent pairs causing misclassification and iterate utterance coverage until each pair's confusion < 5%.",
+    "End-to-end conversation tests: 150 scripted sessions covering core flows; success defined as correct resolution or graceful handoff within 6 turns.",
+    "Fallback & escalation rate monitoring: simulated sessions target fallback ≤ 8%; review 100% of fallbacks manually for correctness.",
+    "Adversarial / prompt-injection tests: run 50 adversarial utterances and confirm no sensitive data is returned or actions executed.",
+    "Latency and throughput checks: measure response latency target ≤ 600ms for NLU-only paths, and document expected additional latency for LLM fallbacks.",
+    "Localization QA: sample 10% of Armenian and Russian utterances reviewed by a native speaker for tone, grammar, and cultural appropriateness.",
+    "Security & privacy checklist: validate token exchange patterns, data minimization, and retention policies in prototype documentation (simulated verification)."
+  ]
+}

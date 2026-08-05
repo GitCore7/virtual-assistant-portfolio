@@ -1,0 +1,178 @@
+{
+  "title": "Simulated Executive Week: Calendar Management and Conflict Resolution — Sergey Hakobyan (AI Virtual Assistant, Yerevan)",
+  "scenario": "Independent simulated portfolio project (not paid client work). I created a five-day executive calendar and resolved scheduling conflicts for a fictional executive team. All names, organizations, and events are simulated for interview demonstration and training purposes. The calendar shows realistic times, attendee lists, preparation notes, and clear conflict-resolution messages that an AI-powered virtual assistant would produce when managing an executive schedule from Yerevan (Asia/Yerevan, UTC+04:00).",
+  "skills": [
+    "Executive calendar management",
+    "Time zone coordination (Asia/Yerevan / UTC+04:00)",
+    "Meeting preparation and agenda creation",
+    "Conflict identification and prioritization",
+    "Professional written communications (meeting invites, reschedule notices)",
+    "Stakeholder prioritization and etiquette",
+    "Use of calendar automation tools (Google Calendar / Outlook scheduling workflows)",
+    "Buffer and travel-time planning",
+    "Beginner-friendly documentation and handoff-ready notes"
+  ],
+  "calendar": [
+    {
+      "date": "2026-08-10",
+      "start_time": "09:00",
+      "end_time": "09:30",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Daily Briefing — Team Stand-up (Simulated)",
+      "attendees": "Simulated: CEO (Aram Grigoryan), CTO (Lilit Hovhannisyan), Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Google Meet link (placeholder)",
+      "preparation": "Prepare 3 key updates (progress, blockers, priorities); attach metrics snapshot (1 page); confirm availability for follow-ups.",
+      "status": "Simulated - confirmed"
+    },
+    {
+      "date": "2026-08-10",
+      "start_time": "15:00",
+      "end_time": "16:30",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Investor Pitch Prep Workshop (Simulated)",
+      "attendees": "Simulated: CEO, CFO, Presentation Coach, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Conference Room B / placeholder video link",
+      "preparation": "Finalize pitch deck v3; compile 2-slide financial appendix; run timed rehearsal (20 minutes). Bring laptop with presenter notes.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-11",
+      "start_time": "08:30",
+      "end_time": "09:15",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "LinkedIn Outreach Strategy — Focus Block (Simulated)",
+      "attendees": "Simulated: Sergey Hakobyan (VA) — focus-only block",
+      "location_or_link": "Simulated: N/A (Focus time)",
+      "preparation": "Draft 8 personalized outreach templates; segment target list by role; set reminders to A/B test two subject lines.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-11",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Marketing Sync (Simulated)",
+      "attendees": "Simulated: Head of Marketing, Content Lead, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Teams link (placeholder)",
+      "preparation": "Attach last week's campaign metrics (1 page); propose 3 topic ideas for next newsletter; prepare 5-minute wins update.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-11",
+      "start_time": "11:30",
+      "end_time": "12:30",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Sales Demo — Simulated Prospect (fictional)",
+      "attendees": "Simulated: Sales Rep, Prospect (Acme Corp - fictional), Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Demo room / placeholder webinar link",
+      "preparation": "Confirm demo environment; run through 20-minute product demo script; prepare answers for common pricing questions.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-12",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Recruitment Interview — Candidate A (Simulated)",
+      "attendees": "Simulated: Hiring Manager, Candidate (fictional), Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Interview Room / placeholder video link",
+      "preparation": "Share interview rubric; send candidate welcome packet (5 minutes); confirm panel availability and question assignments.",
+      "status": "Simulated - confirmed"
+    },
+    {
+      "date": "2026-08-12",
+      "start_time": "10:30",
+      "end_time": "12:00",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Product Roadmap Review (Simulated)",
+      "attendees": "Simulated: Product Manager, Engineering Lead, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Conference Room A / placeholder link",
+      "preparation": "Distribute current roadmap PDF; highlight 3 decision points; collect estimated effort ranges before meeting.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-13",
+      "start_time": "09:00",
+      "end_time": "10:00",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Executive Check-in (Simulated)",
+      "attendees": "Simulated: CEO, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Private call link",
+      "preparation": "Prepare one-page executive summary (priorities, risks, requests); highlight decisions needed this week.",
+      "status": "Simulated - confirmed"
+    },
+    {
+      "date": "2026-08-13",
+      "start_time": "14:00",
+      "end_time": "14:45",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Client Status Call — BetaHealth (Simulated, fictional)",
+      "attendees": "Simulated: Account Manager, Client PM (fictional), Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Client call link",
+      "preparation": "Share current deliverables list; prepare a 5-minute status script; confirm client questions in advance.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-13",
+      "start_time": "14:30",
+      "end_time": "15:15",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Operations Sprint Planning (Simulated)",
+      "attendees": "Simulated: Ops Team, Scrum Master, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Ops channel / placeholder link",
+      "preparation": "Publish sprint backlog; ask team for capacity estimates; prepare retrospective notes.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-14",
+      "start_time": "09:00",
+      "end_time": "10:30",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Company All-hands (Simulated)",
+      "attendees": "Simulated: All staff, Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: All-hands auditorium / placeholder video link",
+      "preparation": "Coordinate slides from each department (one slide each); confirm presenter order; set recording on.",
+      "status": "Simulated - scheduled"
+    },
+    {
+      "date": "2026-08-14",
+      "start_time": "10:00",
+      "end_time": "11:00",
+      "timezone": "Asia/Yerevan (UTC+04:00)",
+      "meeting": "Vendor Onboarding — Platform integrations (Simulated)",
+      "attendees": "Simulated: Vendor Lead, Integration Engineer (fictional), Sergey Hakobyan (VA)",
+      "location_or_link": "Simulated: Vendor portal link",
+      "preparation": "Send onboarding checklist; confirm API keys availability; request test account details 24 hours prior.",
+      "status": "Simulated - scheduled"
+    }
+  ],
+  "conflicts_resolved": [
+    {
+      "conflict": "2026-08-11 Marketing Sync (11:00-12:00) overlaps with Sales Demo (11:30-12:30). Overlap window: 11:30-12:00.",
+      "decision": "Prioritize the Sales Demo (external, revenue-facing) at its scheduled time. Offer Marketing Sync a reschedule immediately after the demo or a split attendance option (recording + 1:1 follow-up).",
+      "message_sent": "To Marketing Team (Simulated): \"Simulated: Heads-up — the Marketing Sync currently set for 11:00-12:00 overlaps with a customer-facing Sales Demo at 11:30 that we will keep as scheduled. Proposed options: (A) Move Marketing Sync to 12:30-13:00 today; (B) Keep at 11:00 and I will record it and run a 15-minute recap with you at 12:30. Please reply with preference; I will update invites. — Sergey (Simulated VA)\""
+    },
+    {
+      "conflict": "2026-08-13 Client Status Call (14:00-14:45) overlaps with Operations Sprint Planning (14:30-15:15). Overlap window: 14:30-14:45.",
+      "decision": "Keep the client call intact. Request the Ops team to shift start to 15:00 so both meetings host full participation. If Ops cannot shift, propose leaving a 15-minute Ops planning pre-read and a later 30-minute sync.",
+      "message_sent": "To Operations Team (Simulated): \"Simulated: FYI — the Operations Sprint Planning is currently 14:30-15:15 and overlaps with a client status call from 14:00-14:45. Can Ops shift the planning meeting to 15:00-15:45 today so that all required stakeholders can attend both? If not possible, please send a 3-slide pre-read and propose a 30-minute follow-up slot. Please confirm within 30 minutes so I can update calendar invites. — Sergey (Simulated VA)\""
+    },
+    {
+      "conflict": "2026-08-14 Company All-hands (09:00-10:30) overlaps with Vendor Onboarding (10:00-11:00). Overlap window: 10:00-10:30.",
+      "decision": "Reschedule Vendor Onboarding to start after the all-hands (preferred) or move to an afternoon slot. Provide vendor with 11:15 or 14:00 as alternatives and request a quick check-in if they prefer to start on time with their engineer only.",
+      "message_sent": "To Vendor (Simulated): \"Simulated: Thank you — we discovered a scheduling overlap: our internal all-hands runs 09:00-10:30 and would prevent key stakeholders from joining your 10:00 onboarding. Could we please move the onboarding to 11:15-12:00 or 14:00-14:45 today? If none work, please propose two alternatives. We apologize for the short notice and appreciate flexibility. — Sergey Hakobyan (Simulated VA)\""
+    }
+  ],
+  "scheduling_rules": [
+    "Always indicate simulated/fake status in calendar notes when events are fictional (e.g., prefix with 'Simulated').",
+    "Time zone: All times are Asia/Yerevan (UTC+04:00); when inviting external attendees, include their local time in the invite body.",
+    "Buffers: Insert a minimum 15-minute buffer between meetings by default; for presentations or travel, use 30 minutes.",
+    "Prioritization: External customer-facing meetings and investor interactions have priority over internal syncs; apply 'customer-first' rule when resolving conflicts.",
+    "Conflict resolution workflow: (1) Identify overlap and affected attendees; (2) Prioritize by business impact; (3) Propose 1–2 alternate times immediately; (4) Send polite, concise messages to affected parties and update calendar after confirmation.",
+    "Maximum meeting length: Avoid internal meetings longer than 90 minutes without a planned break; use shorter focused blocks (30–60 minutes) when possible.",
+    "Reminders: Send a confirmation 24 hours prior and a reminder 30 minutes prior. For high-priority external meetings, confirm attendance 48 hours prior.",
+    "Documentation: Attach agenda and required materials at least 2 hours ahead for internal meetings and 24 hours ahead for external demos or investor calls.",
+    "Double-booking rule: Never double-book the same key attendee; if unavoidable, propose split attendance or delegate a named backup.",
+    "Communication style: Use brief, professional messages with clear options, deadlines for responses (e.g., 'Please confirm within 30 minutes'), and explicit simulated labeling when applicable."
+  ]
+}
